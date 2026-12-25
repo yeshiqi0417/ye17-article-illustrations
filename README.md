@@ -43,6 +43,28 @@ Use $ye17-article-illustrations 用叶十七配图，给下面这篇文章出 4 
 - 单张概念：「为『……』生成一张叶十七正文配图」
 - 改图：「去掉左上角的标题，其他保持不动」「17 跑位了，按参考图修正角色」
 
+## 示例效果
+
+### 透明作者
+
+![透明作者](examples/images/01-transparent-author.png)
+
+### 头顶长出 17
+
+![头顶长出 17](examples/images/02-head-17.png)
+
+### 复印怪机器
+
+![复印怪机器](examples/images/03-copy-machine.png)
+
+### 全程都有我
+
+![全程都有我](examples/images/04-always-there.png)
+
+### 盖章记忆点
+
+![盖章记忆点](examples/images/05-memory-stamp.png)
+
 ## 目录结构
 
 ```
@@ -50,6 +72,7 @@ Use $ye17-article-illustrations 用叶十七配图，给下面这篇文章出 4 
 ├── README.md
 ├── LICENSE                 # MIT（Ian）
 ├── NOTICE.md               # 致谢与改编说明
+├── examples/images/        # README 示例效果图
 └── ye17-article-illustrations/     # 真正要安装到 skills 目录的子目录
     ├── SKILL.md
     ├── LICENSE
