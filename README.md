@@ -22,7 +22,7 @@
 
 ```powershell
 New-Item -ItemType Junction -Path "$env:USERPROFILE\.workbuddy\skills\ye17-article-illustrations" `
-  -Target "D:\ye17-skills\ye17-article-illustrations\ye17-article-illustrations"
+  -Target "D:\叶十七的AI工作台\ye17-skills\ye17-article-illustrations\ye17-article-illustrations"
 ```
 
 **Codex**：
