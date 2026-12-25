@@ -1,0 +1,6 @@
+interface:
+  display_name: "叶十七正文配图"
+  short_description: "为中文文章生成清爽怪诞、有叶十七IP的正文配图资产"
+  default_prompt: "Use $ye17-article-illustrations to 为这篇中文文章设计并生成几张叶十七正文配图。"
+policy:
+  allow_implicit_invocation: true

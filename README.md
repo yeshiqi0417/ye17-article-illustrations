@@ -1,271 +1,86 @@
-# Ian Xiaohei Illustrations
+# 叶十七 · 怪诞正文配图（ye17-article-illustrations）
 
 > 把中文文章里的判断、流程、状态和隐喻，变成一张张白底、手绘、怪诞但清爽的正文配图。
->
-> 16:9 横版 | 小黑 IP | 纯白手绘 | 少量红橙蓝中文批注 | Codex Skill
+> 16:9 横版 ｜ 叶十七 IP ｜ 纯白手绘草图世界 ｜ 彩色主角 + 少量红 / 橘金 / 蓝手写批注
 
----
+本仓库是 [helloianneo/ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) 的品牌定制版（Fork，MIT License）：沿用它的工作流、风格 DNA 与 QA 体系，把固定主角从 Ian 的「小黑」换成了叶十七，并重写了角色设定、配色分工、动作库与提示词模板。
 
-## 这个仓库是什么?
+- 原作者：Ian（[GitHub](https://github.com/helloianneo) · [X](https://x.com/ianneo_ai)）
+- 定制与维护：yeshiqi0417
 
-Ian Xiaohei Illustrations 是一个 Codex Skill，用来指导 AI Agent 为中文文章、帖子、博客、Notion 文档和方法论内容生成正文配图。
+## 固定主角：叶十七
 
-它不是通用插画 prompt，也不是 PPT 信息图模板。它的核心目标是：先理解文章里的认知锚点，再把其中一个判断、流程、结构、状态或隐喻，变成一张有记忆点的 16:9 手绘解释图。
+约 2.7 头身的 Q 版年轻男生：深棕蓬松短卷发、黑色长方框眼镜（上框粗下框细）、炭紫灰连帽卫衣（胸口细白色空心方框 + 深色帽绳）、棕灰阔腿裤、奶白厚底鞋；发梢画面右侧顶着一组短胖圆润的橘金色数字「17」+ 7 右上角一片小绿叶，是整张图的记忆点。
 
-默认视觉 IP 是“小黑”：一个黑色实心、白点眼、细腿、空表情的小角色。小黑不是吉祥物，不是贴纸，也不是站在角落里的装饰物，而是正在认真参与系统运转的荒诞工作者。
+**视觉总原则**：角色保留品牌原色（水彩手绘），其余世界是纯白纸上的黑色手绘线稿；橘金 `#FDAF3D` 是主流程色（呼应发梢 17），红色只留给问题 / 结果，蓝色只留给补充说明 / 系统状态。
 
-一句话：**让 AI 不只是“配一张图”，而是把文章里的一个关键认知动作画出来。**
-
----
-
-## 适合谁用
-
-特别适合：
-
-- 写中文文章，需要正文配图和文章插图的人
-- 做知识型内容、方法论内容、AI 工作流内容的人
-- 想把抽象判断画成具体隐喻的人
-- 想要一种比 PPT 信息图更轻、更怪、更有个人识别度的配图风格的人
-- 用 Codex 做内容生产，希望稳定复用一套视觉语言的人
-
-不适合：
-
-- 想要商业插画、品牌 KV 或精致扁平插画的人
-- 想要传统 PPT 信息图、复杂架构图或流程图的人
-- 想要儿童卡通、可爱 IP、表情包风格的人
-- 想把大量正文、长段解释或完整课程页塞进一张图里的人
-- 需要严格可编辑矢量源文件的人
-
----
-
-## 它会产出什么
-
-默认输出：
-
-- 16:9 横版正文配图
-- 一篇文章的 4-8 张 shot list
-- 每张图的主题、核心意思、结构类型、小黑动作和中文标注建议
-- 最终 PNG 图片，保存到 workspace 的 `assets/<article-slug>-illustrations/`
-
-默认不输出：
-
-- PPTX / PDF / Keynote
-- SVG / HTML / Canvas 可编辑图
-- 商业海报或封面 KV
-- 大段文字型信息图
-
----
-
-## 视觉风格
-
-这个 skill 默认使用 Ian 的“小黑怪诞正文配图”风格：
-
-- 纯白背景，不要纸纹、米色、阴影、渐变
-- 黑色手绘线稿，细线，轻微抖动
-- 大量留白，主体只占画面约 40%-60%
-- 少量红色、橙色、蓝色中文手写批注
-- 一张图只表达一个核心动作、结构、状态或隐喻
-- 小黑必须参与核心动作，不能只是装饰
-- 怪诞、有创意、清爽，但不幼稚、不卖萌
-
----
-
-## 示例效果
-
-### 两个断点
-
-![两个断点](examples/images/01-two-breakpoints.png)
-
-### 按目的分拣
-
-![按目的分拣](examples/images/02-sort-by-purpose.png)
-
-### 一鱼多吃
-
-![一鱼多吃](examples/images/03-one-fish-many-uses.png)
-
-### 承接路径
-
-![承接路径](examples/images/04-handoff-path.png)
-
-### 信息井
-
-![信息井](examples/images/05-information-well.png)
-
-### 想法压机
-
-![想法压机](examples/images/06-idea-press.png)
-
-### 内容发酵
-
-![内容发酵](examples/images/07-content-fermentation.png)
-
-### 信任桥
-
-![信任桥](examples/images/08-trust-bridge.png)
-
-这些图片是风格校准样例，不是构图模板。使用时应该从当前文章重新发明隐喻，不要照抄旧案例的物件和构图。
-
----
+角色参考图、色值、九表情、动作库与禁忌见 [`ye17-article-illustrations/references/ye17-ip.md`](ye17-article-illustrations/references/ye17-ip.md)。
 
 ## 安装
 
-克隆仓库：
+**WorkBuddy**：把仓库里的子目录 `ye17-article-illustrations/` 放到 `~/.workbuddy/skills/` 下（或用目录联接指向本仓库，`git pull` 后自动生效）：
+
+```powershell
+New-Item -ItemType Junction -Path "$env:USERPROFILE\.workbuddy\skills\ye17-article-illustrations" `
+  -Target "D:\ye17-skills\ye17-article-illustrations\ye17-article-illustrations"
+```
+
+**Codex**：
 
 ```bash
-git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git
-cd ian-xiaohei-illustrations
+cp -R ./ye17-article-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
 ```
-
-复制 skill 到 Codex skills 目录：
-
-```bash
-mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R ./ian-xiaohei-illustrations "${CODEX_HOME:-$HOME/.codex}/skills/"
-```
-
-安装后，在 Codex 里使用：
-
-```text
-Use $ian-xiaohei-illustrations 为这篇中文文章设计并生成 5 张小黑怪诞正文配图。
-```
-
----
 
 ## 怎么用
 
-### 只做配图规划
-
-```text
-Use $ian-xiaohei-illustrations 先不要生图。
-请分析下面这篇文章哪里值得配图，输出 5 张左右的 shot list。
-每张图写清楚：放在哪段后、主题、核心意思、结构类型、小黑在做什么、建议中文标注词。
+```
+Use $ye17-article-illustrations 用叶十七配图，给下面这篇文章出 4 张正文配图。
 
 <粘贴文章>
 ```
 
-### 直接生成正文配图
-
-```text
-Use $ian-xiaohei-illustrations 把下面这篇文章生成 4 张小黑怪诞正文配图。
-要求：16:9 横版、纯白背景、黑色手绘线稿、少量红橙蓝中文手写批注。
-
-<粘贴文章>
-```
-
-### 为单个概念生成一张图
-
-```text
-Use $ian-xiaohei-illustrations 为“信任不是喊出来的，而是一块证据一块证据铺过去”生成一张正文配图。
-画面要怪诞但清爽，小黑必须承担核心动作。
-```
-
-### 去掉图里的标题或错误文字
-
-```text
-Use $ian-xiaohei-illustrations 帮我编辑这张图，去掉左上角的“流程图”标题，其他内容保持不变。
-```
-
-更多示例见 [examples/prompts.md](examples/prompts.md)。
-
----
-
-## 工作流程
-
-这个 skill 的流程是：
-
-1. 读取文章、Markdown、Notion 内容、截图或用户给的主题
-2. 提炼核心观点、认知转折、流程结构和适合视觉化的段落
-3. 先输出 shot list：每张图只选一个认知锚点
-4. 为每张图选择结构类型：Workflow、系统局部、前后对比、角色状态、概念隐喻、方法分层、地图路线或小漫画分镜
-5. 重新发明一个低科技、怪诞但成立的物理隐喻
-6. 让小黑承担核心动作
-7. 每张图单独调用图像模型生成
-8. 按 QA checklist 检查：白底、留白、小黑动作、中文标注、非 PPT 感、非旧案例复刻
-9. 保存最终 PNG，并报告用途和路径
-
----
+- 只做规划：「先出一版叶十七配图建议 / shot list，不要生图」
+- 单张概念：「为『……』生成一张叶十七正文配图」
+- 改图：「去掉左上角的标题，其他保持不动」「17 跑位了，按参考图修正角色」
 
 ## 目录结构
 
-```text
+```
 .
 ├── README.md
-├── LICENSE
-├── NOTICE.md
-├── assets/
-│   └── ian-wechat-qr.jpg
-├── examples/
-│   ├── images/
-│   │   ├── 01-two-breakpoints.png
-│   │   ├── 02-sort-by-purpose.png
-│   │   └── ...
-│   └── prompts.md
-└── ian-xiaohei-illustrations/
+├── LICENSE                 # MIT（Ian）
+├── NOTICE.md               # 致谢与改编说明
+└── ye17-article-illustrations/     # 真正要安装到 skills 目录的子目录
     ├── SKILL.md
-    ├── agents/
-    │   └── openai.yaml
-    ├── assets/
-    │   └── examples/
+    ├── LICENSE
+    ├── NOTICE.md
+    ├── agents/openai.yaml
+    ├── assets/ref-*.png            # 叶十七官方参考图（头像 / 正立全身 / 挥手 / 写代码 / 九表情…）
     └── references/
-        ├── style-dna.md
-        ├── xiaohei-ip.md
-        ├── composition-patterns.md
-        ├── prompt-template.md
-        └── qa-checklist.md
+        ├── ye17-ip.md              # 叶十七角色设定（外形 / 色值 / 表情 / 动作 / 禁忌）
+        ├── style-dna.md            # 风格 DNA 与配色分工
+        ├── composition-patterns.md # 结构类型、原创隐喻法、反复刻规则
+        ├── prompt-template.md      # 生图提示词模板 + 编辑提示
+        └── qa-checklist.md         # 生成后检查清单
 ```
 
-真正需要安装到 Codex 的是子目录：
+## 分支与上游同步
 
-```text
-ian-xiaohei-illustrations/
+| 分支 | 作用 | 规则 |
+| --- | --- | --- |
+| `main` | 上游 `helloianneo/ian-xiaohei-illustrations` 的镜像 | 不改动，只做 fast-forward；可在 GitHub 点 **Sync fork** |
+| `ye17`（默认） | 叶十七品牌线 | 所有定制都在这里；同步上游时 `git rebase main` |
+
+```bash
+git fetch upstream
+git switch main && git merge --ff-only upstream/main && git push origin main
+git switch ye17 && git rebase main
+git push --force-with-lease origin ye17
 ```
 
-根目录的 README、LICENSE、NOTICE 和 examples 是 GitHub 分享文档。
+> 本仓库 `ye17` 分支已移除上游的小黑示例图与作者个人二维码（它们在 `main` 分支和上游仓库里随时可查）；如需对照风格，请切到 `main` 查看。
 
----
+## 许可与致谢
 
-## 注意事项
-
-- 图片里的中文文字越短越稳定。
-- 每张图只讲一个核心结构，不要把文章做成说明书。
-- 小黑必须承担核心动作；如果去掉小黑画面仍然完全成立，说明小黑太装饰了。
-- 示例图只用于校准线条密度、留白、颜色克制和小黑参与方式，不要复刻构图。
-- AI 图像模型可能出现错字、幻觉标签、风格漂移或多余标题，生成后需要检查。
-- 如果中文错字严重，优先减少标注词并重生成。
-
----
-
-## 相关项目
-
-- [Ian Handdrawn PPT](https://github.com/helloianneo/ian-handdrawn-ppt) — 中文手绘技术 PPT-style 页面图生成 Skill
-- [Awesome Claude Code Skills](https://github.com/helloianneo/awesome-claude-code-skills) — Claude Code Skills / Agents / Plugins 精选合集
-- [Obsidian + Claude AI Second Brain](https://github.com/helloianneo/obsidian-ai-second-brain) — Obsidian + Claude AI 个人知识库搭建指南
-
----
-
-## 关于作者
-
-**Ian (伊恩)** — 产品设计师 / AI Builder
-
-GitHub 万星、Dribbble 万粉，用 AI 做好玩的东西，探索 AI + 自由。
-
-- 个站：[ianneo.xyz](https://ianneo.xyz)
-- X/Twitter：[@ianneo_ai](https://x.com/ianneo_ai)
-- GitHub：[helloianneo](https://github.com/helloianneo)
-- Design Engineer Notes 课程：[denotes.dev](https://denotes.dev)
-- Indie Builders 社群：[ianneo.xyz/ib](https://ianneo.xyz/ib)
-
-交流合作加我微信，备注来意：
-
-<p>
-  <img src="assets/ian-wechat-qr.jpg" alt="Ian 微信二维码" width="120">
-</p>
-
-扫不了就搜微信号 `ianneoxyz`。
-
----
-
-## License
-
-MIT License. See [LICENSE](LICENSE).
+- 工作流、风格框架与部分文档改写自 **Ian / ian-xiaohei-illustrations**（MIT License），特此致谢。原「小黑」角色与示例图版权归 Ian 所有，本仓库 `ye17` 分支未包含这些示例图。
+- 叶十七 IP 形象、参考图与定制文档归 yeshiqi0417 所有。
